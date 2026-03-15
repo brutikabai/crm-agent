@@ -1,0 +1,17 @@
+customer_id,name,email,last_active_days,plan,total_spend,status,industry,notes
+C001,Alice Johnson,alice@techcorp.com,5,enterprise,45000,active,Technology,Loves new features
+C002,Bob Martinez,bob@retailco.com,75,pro,12000,inactive,Retail,Was very engaged 3 months ago
+C003,Carol White,carol@healthinc.com,90,basic,2500,churn_risk,Healthcare,Complained about pricing last call
+C004,David Kim,david@financeplus.com,10,enterprise,78000,active,Finance,Expanding team next quarter
+C005,Eve Singh,eve@edulearn.com,120,pro,8000,churn_risk,Education,No login in 4 months
+C006,Frank Brown,frank@logistix.com,3,basic,1500,active,Logistics,New customer — onboarding
+C007,Grace Chen,grace@mediahouse.com,65,pro,15000,inactive,Media,Last contacted 2 months ago
+C008,Henry Davis,henry@autoparts.com,200,basic,3000,churn_risk,Automotive,Contract expires in 30 days
+C009,Iris Taylor,iris@cloudtech.com,8,enterprise,95000,active,Technology,Top account — quarterly review due
+C010,James Wilson,james@foodchain.com,45,pro,11000,active,Food & Beverage,Interested in enterprise upgrade
+C011,Karen Moore,karen@realestate.com,30,basic,4000,active,Real Estate,Asked about advanced analytics
+C012,Leo Martinez,leo@startup.io,150,pro,6000,churn_risk,Technology,Funding ran out — at risk
+C013,Maya Patel,maya@consulting.co,55,enterprise,32000,inactive,Consulting,Team restructure caused inactivity
+C014,Nathan Clark,nathan@pharma.com,12,enterprise,67000,active,Pharmaceutical,Strong advocate — potential referral
+C015,Olivia Scott,olivia@nonprofit.org,80,basic,800,inactive,Non-Profit,Budget constraints mentioned
+C016,Brutika,brutiikaa@gmail.com,30,pro,50000,active,Technology,-

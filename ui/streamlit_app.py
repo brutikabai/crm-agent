@@ -23,6 +23,13 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+# Read Streamlit Cloud secrets if available
+try:
+    for key, val in st.secrets.items():
+        os.environ.setdefault(key, str(val))
+except Exception:
+    pass
+
 st.set_page_config(
     page_title="CRM Agent",
     page_icon="🤖",
